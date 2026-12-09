@@ -4,6 +4,7 @@ Kept as searchable context for past architectural calls. The git log has the ful
 
 | # | Commit | Summary |
 | --- | --- | --- |
+| — | — | Updated the web minimatch override from 11.0.1 to 11.0.10 to fix wildcard compilation, literal escaping, and shared matcher cache advisories without upgrading other dependencies |
 | #384 | — | Made graceful Stop/Continue a two-phase atomic handshake so Continue during drain replans pending uploads in the same run instead of still finalizing as stopped |
 | #389 | — | Added Settings → About release checks and operator-confirmed, checksum-verified self-update; restart preserves the executable path, drains SSE promptly, uses backward-compatible `serve` arguments, and warns when replacing a development build |
 | — | — | First-password creation now clears any session and requires an explicit login before onboarding can access settings; onboarding-time 401s return to that login screen |
